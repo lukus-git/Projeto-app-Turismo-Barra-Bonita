@@ -8,13 +8,12 @@ const routes: Routes = [
   },
   {
     path: 'parque',
-    loadChildren: () => import('./hotel/parque/parque.module').then( m => m.ParquePageModule)
+    loadComponent: () => import('./hotel/parque/parque.page').then(m => m.ParquePage)
   }
 ];
+
 @NgModule({
-  imports: [
-    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })
-  ],
+  imports: [RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })],
   exports: [RouterModule]
 })
 export class AppRoutingModule {}
