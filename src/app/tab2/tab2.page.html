@@ -1,17 +1,33 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
+  <ion-toolbar color="tertiary">
     <ion-title>
-      Tab 2
+      Turismo
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-list>
+  <ion-item-sliding>
+    <ion-item>
+      <ion-thumbnail slot="start"><img src="https://barrabonita.sp.gov.br/storage/turismo/pontos-turisticos/5j7sbhmqHP.jpg" alt="Ponte"></ion-thumbnail>
+      <ion-label>
+        <ion-text color="primary">
+          <h2>Ponte Campo Salles</h2>
+        </ion-text>
+        <p>Barra Bonita</p>
+      </ion-label>
+      <ion-note slot="end">São Paulo</ion-note>
+    </ion-item>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+    <ion-item-options side="end">
+      <ion-item-option (click)="openSite('https://barrabonita.sp.gov.br/turismo/pontos-turisticos/ponte-campos-salles')">
+        <ion-icon color="danger" slot="icon-only" name="information-circle-outline"></ion-icon>
+      </ion-item-option>
+      <ion-item-option (click)="like()">
+        <ion-icon slot="icon-only" name="star-outline"></ion-icon>
+      </ion-item-option>
+    </ion-item-options>
+  </ion-item-sliding>
+</ion-list>
 </ion-content>
